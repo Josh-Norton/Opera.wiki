@@ -4,26 +4,26 @@ Due Date
 Aug 14, 2021 6:59:22 PM
 
 Roles
-- Foley Artists
--- Dallas
--- Justin?
+* Foley Artists
+** Dallas
+** Justin?
 
-- Art Director
--- Jon Ray
+* Art Director
+** Jon Ray
 
-* - Music
-* -- Jon Ray
-* -- Justin?
+* Music
+** Jon Ray
+** Justin?
 
-Camera Controller
--- Van
+* Camera Controller
+** Van
 
-Might Not Bother
--- Lucas
+* Might Not Bother
+** Lucas
 
-Programming
--- Josh
--- Dallas?
+* Programming
+** Josh
+** Dallas?
 
-Coffee Maker
--- Jeff
+* Coffee Maker
+** Jeff
