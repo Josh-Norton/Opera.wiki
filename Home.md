@@ -11,6 +11,10 @@ Roles
 - Art Director
 -- Jon Ray
 
+* - Music
+* -- Jon Ray
+* -- Justin?
+
 Camera Controller
 -- Van
 
