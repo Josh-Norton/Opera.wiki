@@ -5,25 +5,25 @@ Aug 14, 2021 6:59:22 PM
 
 Roles
 * Foley Artists
-** Dallas
-** Justin?
+  * Dallas
+  * Justin?
 
 * Art Director
-** Jon Ray
+  * Jon Ray
 
 * Music
-** Jon Ray
-** Justin?
+  * Jon Ray
+  * Justin?
 
 * Camera Controller
-** Van
+  * Van
 
 * Might Not Bother
-** Lucas
+  * Lucas
 
 * Programming
-** Josh
-** Dallas?
+  * Josh
+  * Dallas
 
 * Coffee Maker
-** Jeff
+  * Jeff
